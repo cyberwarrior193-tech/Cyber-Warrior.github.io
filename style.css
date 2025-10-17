@@ -1,0 +1,177 @@
+/* General Reset and Neon Background */
+body {
+    font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /* Apple-inspired font stack */
+    margin: 0;
+    padding: 0;
+    /* Deep, dark background with a soft neon glow effect */
+    background: #000000;
+    background-image: radial-gradient(circle at top left, rgba(255, 0, 255, 0.1), transparent 50%), 
+                      radial-gradient(circle at bottom right, rgba(0, 255, 255, 0.1), transparent 50%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 70px;
+    color: #ffffff; /* White text for contrast */
+    box-sizing: border-box;
+}
+
+/* Main Container */
+.instagram-clone {
+    width: 100%;
+    max-width: 935px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 28px;
+    padding: 20px;
+}
+
+/* 🧊 Professional Transparent Card Style (Frosted Glass Effect) */
+.card {
+    background-color: rgba(255, 255, 255, 0.05); /* Very light, barely visible transparency */
+    border-radius: 18px; /* Smooth, modern rounding */
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37); /* Deep, soft shadow */
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle white outline */
+    backdrop-filter: blur(10px); /* Stronger blur for professional "frosted glass" */
+    -webkit-backdrop-filter: blur(10px);
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 40px 0 rgba(0, 255, 255, 0.2); /* Cyan neon glow on hover */
+}
+
+/* Navigation Bar (Header) */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent dark header */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px 0;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #00ffcc; /* Neon Cyan */
+    text-shadow: 0 0 5px #00ffcc;
+}
+
+.nav-icons span {
+    color: #ffffff;
+    transition: color 0.3s;
+}
+
+.nav-icons span:hover {
+    color: #ff00ff; /* Neon Magenta on hover */
+    text-shadow: 0 0 5px #ff00ff;
+}
+
+/* Story/Highlights Section - Neon Border */
+.story-circle {
+    /* Base style copied from index.html (removed img placeholder for cleanliness) */
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5px;
+    overflow: hidden;
+
+    /* NEON BORDER EFFECT */
+    border: 3px solid transparent;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)) padding-box,
+                linear-gradient(to right, #00ffcc, #ff00ff) border-box; 
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5); /* Outer glow */
+}
+
+.story-name {
+    color: #aaaaaa;
+}
+
+/* Post and Sidebar Components */
+.username {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.real-name, .suggestions-header, .comments-link {
+    color: #888888;
+}
+
+.switch-link, .follow-link {
+    color: #00ffcc; /* Neon cyan links */
+    text-decoration: none;
+}
+
+/* Image Upload Box - Apple Website Icon Inspired */
+.image-upload-box {
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.2); /* Darker transparent box */
+    border: 2px dashed rgba(255, 255, 255, 0.3); /* Dashed border for upload area */
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.image-upload-box:hover {
+    border-color: #ff00ff; /* Neon magenta on hover */
+    background-color: rgba(255, 0, 255, 0.05);
+}
+
+.upload-icon {
+    font-size: 48px;
+    color: #00ffcc;
+    margin-bottom: 5px;
+    font-weight: 200; /* Thin, elegant arrow */
+}
+
+.upload-label {
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.upload-tip {
+    font-size: 12px;
+    color: #888888;
+    margin-top: 5px;
+}
+
+/* Post Content */
+.post-media {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    /* Other styles for post-media remain the same */
+}
+
+.post-actions span {
+    color: #ffffff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding-top: 50px;
+    }
+    .instagram-clone {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        display: none;
+    }
+}
